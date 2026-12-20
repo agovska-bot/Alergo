@@ -1,0 +1,6 @@
+{
+  "name": "АлергоПас (AllergoPass)",
+  "description": "Мобилна апликација за пасош на алергени, скенирање производи, QR менија и AI анализа на декларации.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
